@@ -9,10 +9,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * This class contains everything regarding formatting and there being a valid course,
- *  * as well as its relation to a department.
+ * Connects departments, assignments, and students (`C-D01-01`),
+ * validates 100% total weights, and displays formatted score tables.
  * @author Elisei Lutcenko
- * @version 1.2
+ * @version 1.3
  */
 
 @Getter
