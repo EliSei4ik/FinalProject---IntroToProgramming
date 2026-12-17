@@ -5,17 +5,16 @@ import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
 
-@Getter
-@Setter
-@ToString
-@EqualsAndHashCode
-
 /**
- * Class containing everything regarding the format and validity of an Address
+ * This class contains everything regarding formatting and there being a valid address
  * @author Elisei Lutcenko
  * @version 1.0
  */
 
+@Getter
+@Setter
+@ToString
+@EqualsAndHashCode
 public class Address {
     private int streetNo;
     private String street;
@@ -43,6 +42,10 @@ public class Address {
         }
     }
 
+    /**
+     * Formats the postal code to be uppercase
+     * @param postalCode the postal code
+     */
     public void setPostalCode(String postalCode) {
         if (isPostalCodeValid(postalCode)) {
             this.postalCode = postalCode.toUpperCase();
